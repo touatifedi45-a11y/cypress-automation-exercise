@@ -1,0 +1,15 @@
+{
+  "name": "cypress-automation-exercise",
+  "version": "1.0.0",
+  "description": "E2E Test Automation Suite for automationexercise.com using Cypress",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  },
+  "author": "Fedi Touati",
+  "license": "ISC"
+}
